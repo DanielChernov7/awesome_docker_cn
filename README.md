@@ -161,6 +161,7 @@ QQ交流2群：938231761（无需密码）
 | Safeline | waf | 开源的waf工具 | [项目地址](https://github.com/chaitin/SafeLine) | [教程地址](https://post.smzdm.com/p/a2x26eg2/) |  |
 | Web-check | 网络 | 站长必备，网站分析工具，支持域名、ip完整分析 | [项目地址](https://github.com/Lissy93/web-check) | [教程地址](https://post.smzdm.com/p/azoq9gq0/) |  |
 | SamWaf | waf | 轻量级的waf防火墙| [项目地址](https://github.com/samwafgo/SamWaf) | [教程地址](https://post.smzdm.com/p/apmrvglw/) |  |
+| NoctGuard Kit | 支付安全 | 自托管USDT支付套件，集成BTCPay Server、USDt插件与发送方地址筛查 | [项目地址](https://github.com/DanielChernov7/noctguard-kit) |  | Docker |
 |  |
 
 
